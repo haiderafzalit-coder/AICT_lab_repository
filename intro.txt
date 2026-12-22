@@ -1,3 +1,3 @@
 my name is Haider. 
 I am trying to learn Git.
-im done with my life
+This thing will be tough in the future
